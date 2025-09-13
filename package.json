@@ -1,0 +1,15 @@
+{
+  "name": "electron-not-app",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:react\" \"npm run dev:electron\"",
+    "dev:react": "cd frontend && npm install && npm run dev",
+    "dev:electron": "wait-on http://localhost:5173 && electron ."
+  },
+  "dependencies": {
+    "electron": "^26.1.0",
+    "concurrently": "^8.2.0",
+    "wait-on": "^7.0.1"
+  }
+}
